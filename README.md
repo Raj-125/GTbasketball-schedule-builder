@@ -1,6 +1,6 @@
 # NCAA Schedule Builder
 
-We worked with GT men's basketball head coach, Scott Cross, and assistant manager, McIntyre Webb, to understand the needs for the team in the past 2026 season. After some conversation, we came to a consensus that the most important software tools they needed would be offseason schedule building tools and player specific training optimization (data analysis). The following project is the first option: 
+We worked with GT men's basketball head coach, Scott Cross, and assistant manager, McIntyre Webb, to understand the needs for the team in the past 2025-2026 season. After some conversation, we came to a consensus that the most important software tools they needed would be offseason schedule building tools and player specific training optimization (data analysis). The following project is the first option: 
 
 Offseason scheduling tool for a D1 men's basketball program. Pairs a React +
 Vite frontend with an Express + SQLite backend that scrapes multiple
