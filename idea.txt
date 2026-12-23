@@ -1,0 +1,13 @@
+Use DraftKings Odds for predicted Q1 teams (top 98)
+BartTorvik for this yr stats, doesn't need to be changed
+Evan Miya for # transfers in / out
+Manually code in arena distance
+hoopdirt for coaching change
+teamrankings for home win %
+
+include / exclude conferences, travel distance
+highlight predicted top teams
+highlight teams that perform better later / worse in the season <- data analysis?
+
+SQLite for database
+Scrape non-constant changes on refresh button, or on site first open

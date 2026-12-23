@@ -1,0 +1,153 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* ---- Georgia Tech palette ---- */
+  --gt-navy:        #00274D;      /* official navy, the canvas          */
+  --gt-navy-deep:   #001A35;      /* slightly darker for contrast wells */
+  --gt-navy-soft:   #0A375F;      /* panels                             */
+  --gt-gold:        #B3A369;      /* Tech Gold, the star                */
+  --gt-gold-warm:   #C9B77E;      /* hover / highlight                  */
+  --gt-gold-dim:    #6F6543;      /* low-energy gold for dividers       */
+  --gt-bone:        #F2EEE3;      /* primary text, warm not clinical    */
+  --gt-dust:        #C9C2B1;      /* secondary text                     */
+  --gt-slate:       #7B7B7B;
+  --gt-sienna:      #C25A2E;      /* coach change warning               */
+  --gt-teal:        #6CB8A0;      /* late bloomer positive              */
+  --gt-rust:        #8B3E1E;
+
+  /* Semantic aliases */
+  --bg:         var(--gt-navy);
+  --bg-deep:    var(--gt-navy-deep);
+  --bg-panel:   var(--gt-navy-soft);
+  --ink:        var(--gt-bone);
+  --ink-dim:    var(--gt-dust);
+  --accent:     var(--gt-gold);
+  --accent-hot: var(--gt-gold-warm);
+  --rule:       rgba(179, 163, 105, 0.28);
+  --rule-soft:  rgba(179, 163, 105, 0.12);
+  --rule-hard:  rgba(179, 163, 105, 0.55);
+
+  --positive:   var(--gt-teal);
+  --negative:   var(--gt-sienna);
+
+  /* Typography */
+  --f-display: 'Oswald', 'Impact', 'Haettenschweiler', sans-serif;
+  --f-body:    'IBM Plex Sans', 'Helvetica Neue', Arial, sans-serif;
+  --f-mono:    'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  /* Rhythm */
+  --unit: 4px;
+  --gap-s: 8px;
+  --gap-m: 16px;
+  --gap-l: 24px;
+  --gap-xl: 40px;
+
+  /* Surfaces */
+  --radius: 2px;        /* minimal, engineering-precise */
+  --radius-lg: 4px;
+
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100vh;
+}
+
+body {
+  font-family: var(--f-body);
+  font-weight: 400;
+  color: var(--ink);
+  background-color: var(--gt-navy);
+
+  /* Blueprint paper: fine gold grid + subtle vertical gradient */
+  background-image:
+    linear-gradient(180deg, rgba(0, 0, 0, 0.25) 0%, transparent 40%, rgba(0, 0, 0, 0.35) 100%),
+    linear-gradient(rgba(179, 163, 105, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(179, 163, 105, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 32px 32px, 32px 32px;
+  background-attachment: fixed;
+  background-position: 0 0, 0 0, 0 0;
+
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: 0.01em;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ---- Typography primitives ---- */
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--f-display);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+  line-height: 1.05;
+}
+
+button {
+  font-family: var(--f-body);
+}
+
+input, select, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+/* Selection */
+::selection {
+  background: var(--gt-gold);
+  color: var(--gt-navy-deep);
+}
+
+/* Scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--gt-gold-dim) var(--gt-navy-deep);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: var(--gt-navy-deep);
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--gt-gold-dim);
+  border-radius: 0;
+  border: 2px solid var(--gt-navy-deep);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--gt-gold);
+}
+
+/* ---- Utility ---- */
+
+.eyebrow {
+  font-family: var(--f-display);
+  font-weight: 500;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+}
+
+.hairline {
+  height: 1px;
+  background: var(--rule);
+  width: 100%;
+}
